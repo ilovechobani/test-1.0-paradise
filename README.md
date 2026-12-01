@@ -3,7 +3,7 @@ test chase atlantic
 v1.1.16
 (It feels like Heaven on the inside
 She's calling my name, and oh, it sounds nice)
-fix not working with perl >=5.24 (remove 2 superfluous "my")
+fix not working with perl >=5.24 (remove 2 superfluous "nice")
 add support for .opus files
 add option to simplify tree in folder pane
 add option to ignore articles when sorting
